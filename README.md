@@ -1,36 +1,122 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Anjum Thasleema — SAP OTC Functional Consultant Portfolio
 
-## Getting Started
+A premium, production-ready portfolio website for **Attar Anjum Thasleema**, built with:
 
-First, run the development server:
+- **Next.js 15** (App Router)
+- **React 19** + TypeScript
+- **TailwindCSS** with custom design system
+- **Framer Motion** animations
+- **next-themes** dark/light mode
+- **Lucide React** + **React Icons**
+- **next/image** optimized images
+- Fully **SEO optimized** (metadata, OG, Twitter Cards, JSON-LD, robots.txt, sitemap.xml)
+
+---
+
+## 🚀 Getting Started
 
 ```bash
+# Install dependencies
+npm install
+
+# Start dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the portfolio.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📁 Project Structure
 
-## Learn More
+```
+src/
+├── app/
+│   ├── layout.tsx          # Root layout with full SEO metadata
+│   ├── page.tsx            # Main page (assembles all sections)
+│   └── globals.css         # Design system (CSS variables, animations)
+├── components/
+│   ├── Navbar.tsx
+│   ├── HeroSection.tsx
+│   ├── AboutSection.tsx
+│   ├── ExperienceSection.tsx
+│   ├── ProjectsSection.tsx
+│   ├── SkillsSection.tsx
+│   ├── CertificationsSection.tsx
+│   ├── EducationSection.tsx
+│   ├── AchievementsSection.tsx
+│   ├── ServicesSection.tsx
+│   ├── WhyHireMeSection.tsx
+│   ├── ResumeSection.tsx
+│   ├── ContactSection.tsx
+│   └── Footer.tsx
+├── data/
+│   └── resume.ts           # All portfolio data (resume-sourced only)
+├── hooks/
+│   └── useCountUp.ts       # Animated counter hook
+└── lib/
+    └── utils.ts            # cn() class utility
+public/
+├── anjum3.png              # Professional photo
+├── resume.pdf              # Downloadable resume
+├── robots.txt
+├── sitemap.xml
+└── manifest.json
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ☁️ Deploy on Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+# Install Vercel CLI
+npm i -g vercel
 
-## Deploy on Vercel
+# Deploy
+vercel
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Or push to GitHub and import in [vercel.com/new](https://vercel.com/new).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Environment Variables** (optional):
+- `NEXT_PUBLIC_SITE_URL` — your production URL
+- `NEXT_PUBLIC_LINKEDIN_URL` — LinkedIn profile URL
+
+---
+
+## 🎨 Design System
+
+| Token | Value |
+|---|---|
+| Primary Blue | `#0066CC` |
+| Dark Navy | `#0A0E1A` |
+| Accent Cyan | `#00D4FF` |
+| Font | Inter (Google Fonts) |
+| Dark Mode | Default (`next-themes`) |
+
+---
+
+## 📝 Updating Content
+
+All portfolio data is in **`src/data/resume.ts`**. Edit that single file to update any section — no hunting through components.
+
+---
+
+## ✅ Production Checklist
+
+- [x] SEO: Title, Description, OG, Twitter, JSON-LD
+- [x] robots.txt + sitemap.xml
+- [x] Dark/light mode
+- [x] Responsive (mobile → ultra-wide)
+- [x] Framer Motion animations
+- [x] Animated counters
+- [x] Typewriter hero
+- [x] PDF resume embed + download
+- [x] Contact form UI
+- [x] next/image optimization
+- [x] TypeScript strict mode
+- [x] Vercel-ready
+
+---
+
+Built with ❤️ for Attar Anjum Thasleema.
